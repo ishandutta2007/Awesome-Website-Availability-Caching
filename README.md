@@ -60,31 +60,31 @@ The global Content Delivery Network (CDN) and edge availability market is estima
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub Stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
+- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub_Stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
   Modern, memory-safe web server and reverse proxy written in Go with automatic HTTPS, active/passive health checks, and origin failover; supports HTTP caching plugins (e.g., Souin) for edge-style caching.
 
-- **[Traefik](https://github.com/traefik/traefik)** [![GitHub Stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
+- **[Traefik](https://github.com/traefik/traefik)** [![GitHub_Stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
   Cloud-native edge router and reverse proxy with dynamic service discovery, circuit breakers, retries, and health-check-based failover; extensible with caching middleware.
 
-- **[Nginx](https://github.com/nginx/nginx)** [![GitHub Stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
+- **[Nginx](https://github.com/nginx/nginx)** [![GitHub_Stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
   High-performance HTTP server and caching reverse proxy (`proxy_cache`); supports `proxy_cache_use_stale` and `stale-if-error` directives to serve cached content during origin outages.
 
-- **[Envoy](https://github.com/envoyproxy/envoy)** [![GitHub Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+- **[Envoy](https://github.com/envoyproxy/envoy)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
   Cloud-native C++ edge and service proxy featuring advanced load balancing, outlier detection, circuit breaking, and HTTP caching filters for resilient origin failover.
 
-- **[Pingora](https://github.com/cloudflare/pingora)** [![GitHub Stars](https://img.shields.io/github/stars/cloudflare/pingora?style=social&color=white)](https://github.com/cloudflare/pingora/stargazers)  
+- **[Pingora](https://github.com/cloudflare/pingora)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudflare/pingora?style=social&color=white)](https://github.com/cloudflare/pingora/stargazers)  
   Cloudflare's open-source, memory-safe Rust framework for building fast, reliable, and programmable HTTP/1/2/3 proxies and caching layers at scale.
 
-- **[HAProxy](https://github.com/haproxy/haproxy)** [![GitHub Stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
+- **[HAProxy](https://github.com/haproxy/haproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
   Industry-standard TCP/HTTP load balancer and reverse proxy with fast health checks, automatic origin failover, and built-in small-object HTTP caching.
 
-- **[Varnish Cache](https://github.com/varnishcache/varnish-cache)** [![GitHub Stars](https://img.shields.io/github/stars/varnishcache/varnish-cache?style=social&color=white)](https://github.com/varnishcache/varnish-cache/stargazers)  
+- **[Varnish Cache](https://github.com/varnishcache/varnish-cache)** [![GitHub_Stars](https://img.shields.io/github/stars/varnishcache/varnish-cache?style=social&color=white)](https://github.com/varnishcache/varnish-cache/stargazers)  
   Established open-source HTTP accelerator and caching proxy with VCL programmability and **grace mode** to keep serving stale content when origin backends fail.
 
-- **[Apache Traffic Server](https://github.com/apache/trafficserver)** [![GitHub Stars](https://img.shields.io/github/stars/apache/trafficserver?style=social&color=white)](https://github.com/apache/trafficserver/stargazers)  
+- **[Apache Traffic Server](https://github.com/apache/trafficserver)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/trafficserver?style=social&color=white)](https://github.com/apache/trafficserver/stargazers)  
   High-performance, modular HTTP/1.1 & HTTP/2 caching proxy and CDN origin/edge server designed for large-scale caching hierarchies.
 
-- **[Souin](https://github.com/darkweak/souin)** [![GitHub Stars](https://img.shields.io/github/stars/darkweak/souin?style=social&color=white)](https://github.com/darkweak/souin/stargazers)  
+- **[Souin](https://github.com/darkweak/souin)** [![GitHub_Stars](https://img.shields.io/github/stars/darkweak/souin?style=social&color=white)](https://github.com/darkweak/souin/stargazers)  
   RFC-compliant HTTP cache middleware for Caddy, Traefik, Nginx, and standalone Go proxies, supporting stale-while-revalidate, stale-if-error, and distributed cache backends.
 
 - **[Abilian CDN](https://pypi.org/project/abilian-cdn/)** *(PyPI)*  
